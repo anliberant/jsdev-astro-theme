@@ -4,6 +4,8 @@
 
 This is the template behind [JSDev.Space](https://jsdev.space) — open-source and ready to deploy.
 
+![JSDev Theme](./jsdev-theme.png)
+
 ---
 
 ## ✨ Features
